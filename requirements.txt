@@ -1,0 +1,13 @@
+python-telegram-bot==20.7
+# --- IGNORE ---
+# This file is used to manage dependencies for the Telegram bot project.
+# It specifies the required version of the 'python-telegram-bot' library.
+# To install the dependencies, run: pip install -r requirements.txt
+# --- IGNORE ---
+# --- IGNORE ---
+# End of requirements.txt
+# --- IGNORE ---
+# --- IGNORE ---
+# End of main.py
+# --- IGNORE ---
+# --- IGNORE ---
